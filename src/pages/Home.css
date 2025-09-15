@@ -1,0 +1,68 @@
+.banner2 {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  background: linear-gradient(to right,rgb(234, 174, 184), #fff8f8); 
+  padding: 20px;
+  border-radius: 10px; 
+  overflow: hidden; 
+  margin-bottom: 20px;
+}
+
+.banner-content {
+  color: #e0623c;
+  padding-left: 50px; 
+}
+
+.discount-text {
+  font-size: 4.5em; 
+  font-weight: bold;
+  margin: 0;
+}
+
+.timer-text {
+  font-size: 2.5em;
+  color: #b83636; 
+  margin-top: 10px;
+}
+
+.explore-button {
+  display: inline-block;
+  padding: 20px 25px;
+  background-color: #df4718; 
+  color: white;
+  text-decoration: none; 
+  border-radius: 50px;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.banner-image img {
+  max-width: 35%;
+  height: 50%;
+  display: block; 
+  object-fit: contain;
+  background-color: pink;
+  border-radius: 10px;
+  margin-left: 50px;
+}
+
+.h1 {
+  font-size: 1.25em;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  text-align: center;
+  color: rgb(15, 101, 167);
+  margin: 50px;
+}
+.product-section{
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}

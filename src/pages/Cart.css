@@ -1,0 +1,13 @@
+.cart{
+    color: black;
+    text-align: center;
+    font-size: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    
+
+}

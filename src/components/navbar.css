@@ -1,0 +1,155 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #232f3e;
+    color: white;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    width: 98%;
+
+
+}
+.navbar h2{
+    font-size: 25px;
+    font-weight: bold;
+    color:#1681ff;
+    margin-left: 10px;
+    text-transform: capitalize;
+    font-style: italic;
+    cursor: pointer;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 48px;
+    margin: 0;
+    padding: 5px;
+}
+
+.nav-links a {
+    color:#1681ff;
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: bold;
+
+}
+.nav-links a:hover{
+    text-decoration: underline;
+    transition: underline 2s ease;
+    color: rgb(21, 87, 174);
+}
+.nav-links a::after{
+    color: gold;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.search input {
+    padding: 5px 0;
+    width: 450px;
+    height: 30px;
+    border-radius: 8px;
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+
+.search input::placeholder {
+  color: #888;
+  font-size: 18px;
+  padding: 10px 10px;
+  text-transform: capitalize;
+  font-style: italic;
+  margin-left: 5px;
+}
+
+.search input:hover {
+    border: 4px solid orange;
+}
+
+.search input:focus {
+  border-color: #ff9900;
+  outline: none;
+  box-shadow: 0 0 12px #c5801833;
+}
+
+.search button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 8px;
+    text-transform: capitalize;
+    background-color: #febd69;
+    color: black;
+    cursor: pointer;
+    height: 30px;
+    font-weight: bold;
+    font-size:18px ;
+    width: 90px;
+}
+
+.search button:hover {
+    background-color: #f3c02b;
+    color: black;
+    border: 1.2px solid black;
+    transition: background-color 0.3s ease-in;
+     filter: drop-shadow(0 0 10px #ff9900);
+
+}
+
+.lang{
+   
+    gap: 15px;
+    font-size: 16px;
+    font-weight: bold;
+
+}
+.cart {
+    margin-left: -30px;
+}
+
+
+.cart h3{
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.nav2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 17px 10px;
+    background-color: #d8aa33; 
+    color: black;
+    top: 65px;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 97px;
+
+
+    
+}
+
+.nav2 ul{
+    
+    display: flex;
+    gap: 300px;
+    margin: 0;
+    padding: 4px;
+    cursor: pointer;
+    
+}
+.nav2 ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 21px;
+}
+
+
